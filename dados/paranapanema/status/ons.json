@@ -9,20 +9,20 @@
   "DI 2027: 404"
  ],
  "ultimo_instante": {
-  "CANOAS I": "2027-01-01T03:00:00",
-  "CANOAS II": "2027-01-01T03:00:00",
-  "CAPIVARA": "2027-01-01T03:00:00",
-  "CHAVANTES": "2027-01-01T03:00:00",
-  "GOV JAYME CANET JR": "2027-01-01T03:00:00",
-  "JURUMIRIM": "2027-01-01T03:00:00",
-  "OURINHOS": "2026-12-31T22:00:00",
-  "PARANAPANEMA": "2027-01-01T04:00:00",
-  "PIRAJU": "2027-01-01T04:00:00",
-  "ROSANA": "2027-01-01T03:00:00",
-  "SALTO GRANDE CS": "2027-01-01T03:00:00",
-  "TAQUARUÇU": "2027-01-01T03:00:00"
+  "CANOAS I": "2027-01-01T12:00:00",
+  "CANOAS II": "2027-01-01T12:00:00",
+  "CAPIVARA": "2027-01-01T12:00:00",
+  "CHAVANTES": "2027-01-01T12:00:00",
+  "GOV JAYME CANET JR": "2027-01-01T12:00:00",
+  "JURUMIRIM": "2027-01-01T12:00:00",
+  "OURINHOS": "2027-01-01T12:00:00",
+  "PARANAPANEMA": "2027-01-01T13:00:00",
+  "PIRAJU": "2027-01-01T11:00:00",
+  "ROSANA": "2027-01-01T12:00:00",
+  "SALTO GRANDE CS": "2027-01-01T12:00:00",
+  "TAQUARUÇU": "2027-01-01T12:00:00"
  },
  "citacao_ho": "ONS, Dados Abertos, conjunto \"Dados Hidráulicos por Reservatório – Base horária\" (https://dados.ons.org.br/dataset/dados_hidrologicos_ho)",
  "citacao_di": "ONS, Dados Abertos, conjunto \"Dados Hidráulicos por Reservatório – Base diária\" (https://dados.ons.org.br/dataset/dados-hidrologicos-res)",
- "atualizado_em": "2027-01-01T05:00:05-03:00"
+ "atualizado_em": "2027-01-01T13:32:32-03:00"
 }
